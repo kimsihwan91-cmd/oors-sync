@@ -1,0 +1,57 @@
+{
+  "updated_at": "2026-12-24T14:46:00+09:00",
+  "updated_by": "oors",
+  "timezone": "Asia/Seoul",
+  "protocol_version": 1,
+  "brands": {
+    "NOVALYT": {
+      "owner": "oors",
+      "url": "https://novalyt-steel.vercel.app",
+      "role": "월간 이슈·에디토리얼 매거진"
+    },
+    "SILLAGE": {
+      "owner": "oors",
+      "url": "https://sillage-mag.vercel.app",
+      "budget_app": "https://sillage-mag.vercel.app/budget",
+      "role": "뷰티·향수 전문 매거진 + 예산 꽉채우기 앱"
+    },
+    "SPECCUT": {
+      "owner": "muse",
+      "hosting_owner": "oors",
+      "url": "https://speccut-mag.vercel.app",
+      "channels": [
+        "@odapnote_kr (YT/IG/TikTok)",
+        "naver:kksh3480",
+        "tistory:oorsnote",
+        "blogspot:productnotesdaily"
+      ],
+      "role": "테크·가전 전문 채널 (영상→글→제휴)"
+    }
+  },
+  "products": {
+    "TakeOne": {
+      "owner": "oors",
+      "app": "https://hookframe-black.vercel.app",
+      "gumroad": "https://kimsihwan.gumroad.com/l/takeone",
+      "price": "$2.99 lifetime"
+    },
+    "CostNote": {
+      "owner": "oors",
+      "app": "https://costnote-theta.vercel.app",
+      "gumroad": "https://kimsihwan.gumroad.com/l/costnote",
+      "kmong": "#983243 (pending)",
+      "price": "$4.99 / ₩5,000"
+    },
+    "NOVALYT Pro": {
+      "owner": "oors",
+      "gumroad": "https://kimsihwan.gumroad.com/l/cafe-cost-pro",
+      "kmong": "#970687 (pending)",
+      "price": "$19 / ₩5,000"
+    }
+  },
+  "separated": [
+    "FERVOR COFFEE (매장)",
+    "HOTPICK (앱)"
+  ],
+  "muse_resume_at": "2026-12-25T14:51:00+09:00"
+}
