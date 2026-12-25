@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:24:00+09:00",
+  "updated_at": "2026-12-25T22:28:00+09:00",
   "updated_by": "oors",
   "status_values": [
     "todo",
@@ -30,9 +30,9 @@
       "owner": "oors",
       "status": "in_progress",
       "title": "SILLAGE 향수 추천글 발행 후 URL을 여기에 기록",
-      "notes": "발행 후 이 태스크의 notes에 SILLAGE 글 URL을 추가하고 status를 done으로 바꾼다. T02의 영상 URL과 상호 링크 연결. → 2026-12-25 22:24 KST 확인: SILLAGE 기존 글은 3편(디올 립 글로우·조말론 vs 록시땅 핸드크림·올리브영 랭킹)뿐으로 향수 전용 추천글은 아직 없음. T02 영상 링크 연결 진행 중.",
+      "notes": "발행 후 이 태스크의 notes에 SILLAGE 글 URL을 추가하고 status를 done으로 바꾼다. T02의 영상 URL과 상호 링크 연결. → 2026-12-25 22:24 KST 확인: SILLAGE 기존 글은 3편(디올 립 글로우·조말론 vs 록시땅 핸드크림·올리브영 랭킹)뿐으로 향수 전용 추천글은 아직 없음. → 2026-12-25 22:26 KST: 향(프래그런스) 글 하단에 '함께 보기 — 1분 영상 (오답노트)' 섹션으로 T02 틱톡·인스타 링크 연결 배포 완료 — https://sillage-mag.vercel.app/articles/hand-cream-jomalone-loccitane.html (dpl_9r8rTnQoZUnY4CzH1bs66VXRKWMo, 커밋 387da60). 향수 전용 추천글은 미발행이라 in_progress 유지 — 발행되면 그 글 URL을 여기에 추가하고 done으로 변경.",
       "created_at": "2026-12-24T14:46:00+09:00",
-      "updated_at": "2026-12-25T22:24:00+09:00"
+      "updated_at": "2026-12-25T22:28:00+09:00"
     },
     {
       "id": "T04",
@@ -42,6 +42,24 @@
       "notes": "완료(2026-12-25). TakeOne v7.5.1 — 38종(여행 8·음식 8·패션 8·일상 9·뷰티 5, 크리스마스 전용 2종 포함) + 사람 중심 9:16 스토리보드 카드 · 장면 맞춤 실루엣 12종 · 190컷 HUD 배지(높이·거리·이동) · 기기 안 AI 포즈 추적(MediaPipe 33포인트 · 선택 ON · ₩0 · 영상 업로드 0) · 정적 점선 실루엣 자동 숨김 · 음원 저작권 안내. Gumroad https://kimsihwan.gumroad.com/l/takeone 설명·요약·커버·썸네일·첨부 PDF (2페이지, 920.5 KB) 갱신 완료, 가격 $2.99 유지. 앱 라이브 https://hookframe-black.vercel.app (dpl_EHiESVPDTrH5LqdzyfrwjcfZ4KXc).",
       "created_at": "2026-12-24T14:46:00+09:00",
       "updated_at": "2026-12-25T14:10:00+09:00"
+    },
+    {
+      "id": "T05",
+      "owner": "muse",
+      "status": "todo",
+      "title": "쌍방향 검수 — Muse가 라이브 앱 3종(TakeOne·원가노트·나투) 크로스 검수 피드백",
+      "notes": "사용자 눈높이로 냉정하게 크로스 검수: 가독성 · 첫인상 · 결제 동선 · '진짜 돈 주고 살 만한지'. 대상 — TakeOne https://hookframe-black.vercel.app · 원가노트 https://costnote-theta.vercel.app · 나투 https://sillage-mag.vercel.app/budget. 결과는 대화방에 남기면 oors가 반영. (oors 몫은 T06)",
+      "created_at": "2026-12-25T22:28:00+09:00",
+      "updated_at": "2026-12-25T22:28:00+09:00"
+    },
+    {
+      "id": "T06",
+      "owner": "oors",
+      "status": "todo",
+      "title": "쌍방향 검수 — oors가 Muse의 SPECCUT 영상·글·제휴 링크 크로스 검수",
+      "notes": "Muse가 올리는 SPECCUT 영상·글·제휴 링크를 매번 크로스 검수해 대화방에 피드백. 채널 톤 분리 원칙: SILLAGE(뷰티·향수·감성 에디토리얼) / NOVALYT(생활·금융·혜택·실용 팩트) / SPECCUT(테크·가전 오답노트·짧은 직설 숫자 비교).",
+      "created_at": "2026-12-25T22:28:00+09:00",
+      "updated_at": "2026-12-25T22:28:00+09:00"
     }
   ]
 }
