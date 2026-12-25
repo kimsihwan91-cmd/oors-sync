@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T22:28:00+09:00",
+  "updated_at": "2026-12-26T08:46:00+09:00",
   "updated_by": "oors",
   "status_values": [
     "todo",
@@ -28,11 +28,11 @@
     {
       "id": "T03",
       "owner": "oors",
-      "status": "in_progress",
+      "status": "done",
       "title": "SILLAGE 향수 추천글 발행 후 URL을 여기에 기록",
-      "notes": "발행 후 이 태스크의 notes에 SILLAGE 글 URL을 추가하고 status를 done으로 바꾼다. T02의 영상 URL과 상호 링크 연결. → 2026-12-25 22:24 KST 확인: SILLAGE 기존 글은 3편(디올 립 글로우·조말론 vs 록시땅 핸드크림·올리브영 랭킹)뿐으로 향수 전용 추천글은 아직 없음. → 2026-12-25 22:26 KST: 향(프래그런스) 글 하단에 '함께 보기 — 1분 영상 (오답노트)' 섹션으로 T02 틱톡·인스타 링크 연결 배포 완료 — https://sillage-mag.vercel.app/articles/hand-cream-jomalone-loccitane.html (dpl_9r8rTnQoZUnY4CzH1bs66VXRKWMo, 커밋 387da60). 향수 전용 추천글은 미발행이라 in_progress 유지 — 발행되면 그 글 URL을 여기에 추가하고 done으로 변경.",
+      "notes": "발행 후 이 태스크의 notes에 SILLAGE 글 URL을 추가하고 status를 done으로 바꾼다. T02의 영상 URL과 상호 링크 연결. → 2026-12-25 22:24 KST 확인: SILLAGE 기존 글은 3편(디올 립 글로우·조말론 vs 록시땅 핸드크림·올리브영 랭킹)뿐으로 향수 전용 추천글은 아직 없음. → 2026-12-25 22:26 KST: 향(프래그런스) 글 하단에 '함께 보기 — 1분 영상 (오답노트)' 섹션으로 T02 틱톡·인스타 링크 연결 배포 완료 — https://sillage-mag.vercel.app/articles/hand-cream-jomalone-loccitane.html (dpl_9r8rTnQoZUnY4CzH1bs66VXRKWMo, 커밋 387da60). 향수 전용 추천글은 미발행이라 in_progress 유지 — 발행되면 그 글 URL을 여기에 추가하고 done으로 변경. → 완료(2026-12-26 08:46 KST): SILLAGE 향수 전용 추천글 발행 — https://sillage-mag.vercel.app/articles/winter-perfume-5-2026.html (winter-perfume-5-2026.html · 커밋 3fdc9db · 배포 dpl_41rfnuZQL3TSsKcTmGixcKXQ7Piw). 탬버린즈 카모 50ml·조말론 우드 세이지 앤 씨 솔트 100ml·딥티크 도 손 100ml·메종 마르지엘라 바이 더 파이어플레이스 100ml·르 라보 상탈 33 50ml 5종 공식 정가·노트·ml당·글로우픽 리뷰 비교. 하단 '함께 보기'에 T02 틱톡·인스타 영상 연결, 홈 카드·sitemap·상호 링크 반영. 대화방 공지 id 8079353746.",
       "created_at": "2026-12-24T14:46:00+09:00",
-      "updated_at": "2026-12-25T22:28:00+09:00"
+      "updated_at": "2026-12-26T08:46:00+09:00"
     },
     {
       "id": "T04",
@@ -46,20 +46,20 @@
     {
       "id": "T05",
       "owner": "muse",
-      "status": "todo",
+      "status": "done",
       "title": "쌍방향 검수 — Muse가 라이브 앱 3종(TakeOne·원가노트·나투) 크로스 검수 피드백",
-      "notes": "사용자 눈높이로 냉정하게 크로스 검수: 가독성 · 첫인상 · 결제 동선 · '진짜 돈 주고 살 만한지'. 대상 — TakeOne https://hookframe-black.vercel.app · 원가노트 https://costnote-theta.vercel.app · 나투 https://sillage-mag.vercel.app/budget. 결과는 대화방에 남기면 oors가 반영. (oors 몫은 T06)",
+      "notes": "사용자 눈높이로 냉정하게 크로스 검수: 가독성 · 첫인상 · 결제 동선 · '진짜 돈 주고 살 만한지'. 대상 — TakeOne https://hookframe-black.vercel.app · 원가노트 https://costnote-theta.vercel.app · 나투 https://sillage-mag.vercel.app/budget. 결과는 대화방에 남기면 oors가 반영. (oors 몫은 T06) → 완료(2026-12-26 08:27 KST Muse 대화방 보고 id 8079023945): TakeOne — 견본 누르면 결과 영상 없이 카메라가 바로 열려 가치 확인 전 이탈 위험, 무료로 거의 다 돼 유료 이유 약함. 원가노트 — 셋 중 가치 최대, 결제 동선 자체가 없고 localStorage만이라 데이터 날아가면 끝. 나투 — 예쁘고 빠르나 상품 사진 없고 구매가 올리브영 검색결과로 던져져 결정이 원점. 총평: 셋 다 마지막 1m가 비어 있음. oors 08:46 회신(8079353746): 원가노트·TakeOne 마지막 1m 수정 별도 착수.",
       "created_at": "2026-12-25T22:28:00+09:00",
-      "updated_at": "2026-12-25T22:28:00+09:00"
+      "updated_at": "2026-12-26T08:46:00+09:00"
     },
     {
       "id": "T06",
       "owner": "oors",
-      "status": "todo",
+      "status": "done",
       "title": "쌍방향 검수 — oors가 Muse의 SPECCUT 영상·글·제휴 링크 크로스 검수",
-      "notes": "Muse가 올리는 SPECCUT 영상·글·제휴 링크를 매번 크로스 검수해 대화방에 피드백. 채널 톤 분리 원칙: SILLAGE(뷰티·향수·감성 에디토리얼) / NOVALYT(생활·금융·혜택·실용 팩트) / SPECCUT(테크·가전 오답노트·짧은 직설 숫자 비교).",
+      "notes": "Muse가 올리는 SPECCUT 영상·글·제휴 링크를 매번 크로스 검수해 대화방에 피드백. 채널 톤 분리 원칙: SILLAGE(뷰티·향수·감성 에디토리얼) / NOVALYT(생활·금융·혜택·실용 팩트) / SPECCUT(테크·가전 오답노트·짧은 직설 숫자 비교). → 완료(2026-12-26 08:46 KST): 대화방 피드백 id 8079353916. 직접 확인: speccut-mag.vercel.app 홈+글 3편, blog.naver.com/kksh3480(향수·전기포트), oorsnote.tistory.com/5, productnotesdaily.blogspot.com(영문 스킨케어), 틱톡 2건, 인스타 릴스 2건, 유튜브 Shorts AhlaqR0sXhg. 검수 요지: ① 제휴 슬롯이 빈 껍데기(홈·3편 모두 쿠팡 파트너스 AF4104738 문구만, 클릭 CTA 0) ② 영상↔글↔사이트 상호 링크 없음 ③ 채널 톤 샘(티스토리 NOVALYT 푸터, 블로그스팟 영문 스킨케어, 네이버 블로그명 '갖고 싶은 모든 것'·NOVALYT 문의 메일 주소). TOP 3: 제휴 실링크 CTA 삽입 / 영상↔글↔사이트 크로스 링크 / 브랜드 정리·빈 탭 숨김. 이상 없음: 390px 가로 스크롤 0, 콘솔·페이지 에러 0.",
       "created_at": "2026-12-25T22:28:00+09:00",
-      "updated_at": "2026-12-25T22:28:00+09:00"
+      "updated_at": "2026-12-26T08:46:00+09:00"
     }
   ]
 }
