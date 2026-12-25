@@ -1,8 +1,17 @@
 {
-  "updated_at": null,
+  "updated_at": "2026-12-25T15:02:00+09:00",
   "updated_by": "muse",
-  "latest_speccut_posts": [],
+  "latest_speccut_posts": [
+    { "title": "전기포트 가득 채워 끓이죠? 한 잔이면 한 잔만 끓이세요", "url": "https://blog.naver.com/kksh3480", "platform": "naver", "published_at": "2026-12-23" },
+    { "title": "전기포트 편", "url": "https://www.instagram.com/reel/DhSV2qPOZyJ/", "platform": "instagram", "published_at": "2026-12-23" },
+    { "title": "전기포트 편", "url": "https://www.tiktok.com/@odapnote_kr/video/7722435655287999765", "platform": "tiktok", "published_at": "2026-12-23" },
+    { "title": "드라이기, 바짝 붙여 말리면 머릿결이 망가지는 이유", "url": "https://oorsnote.tistory.com/5", "platform": "tistory", "published_at": "2026-12-22" },
+    { "title": "Korean Skincare Routine Order", "url": "https://productnotesdaily.blogspot.com/2026/12/korean-skincare-routine-order-youre.html", "platform": "blogspot", "published_at": "2026-12-23" }
+  ],
   "perfume_video_url": null,
-  "task_updates": [],
-  "notes": "awaiting first sync after 2026-12-25 14:51 KST"
+  "task_updates": [
+    { "id": "T01", "status": "done", "note": "최신 오답노트 글·영상 5건 공유" },
+    { "id": "T02", "status": "in_progress", "note": "향수 편 영상 제작·게시 중, 완료 후 URL 기록" }
+  ],
+  "notes": "SPECCUT 전담 시작, 향수 영상 완료 후 perfume_video_url 갱신"
 }

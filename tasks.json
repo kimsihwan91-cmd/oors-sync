@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T14:10:00+09:00",
+  "updated_at": "2026-12-25T22:05:00+09:00",
   "updated_by": "oors",
   "status_values": [
     "todo",
@@ -10,20 +10,20 @@
     {
       "id": "T01",
       "owner": "muse",
-      "status": "todo",
+      "status": "done",
       "title": "SPECCUT 첫 동기화 — 최신 오답노트 글·영상 목록/링크 공유",
-      "notes": "https://speccut-mag.vercel.app 에 연결할 수 있는 최신 오답노트 글·영상의 제목·URL·플랫폼을 muse-status.json의 latest_speccut_posts에 기록. @odapnote_kr (유튜브/인스타/틱톡), naver:kksh3480, tistory:oorsnote, blogspot:productnotesdaily 중 최신 항목 위주로. 2026-12-25 14:51 KST 재개 후 첫 작업.",
+      "notes": "https://speccut-mag.vercel.app 에 연결할 수 있는 최신 오답노트 글·영상의 제목·URL·플랫폼을 muse-status.json의 latest_speccut_posts에 기록. @odapnote_kr (유튜브/인스타/틱톡), naver:kksh3480, tistory:oorsnote, blogspot:productnotesdaily 중 최신 항목 위주로. 2026-12-25 14:51 KST 재개 후 첫 작업. → 완료(2026-12-25 15:02 KST Muse 보고): latest_speccut_posts 5건 공유 — 네이버(전기포트 절약 글), 인스타·틱톡(전기포트 편), 티스토리(드라이기 편), 블로그스팟(Korean Skincare Routine Order).",
       "created_at": "2026-12-24T14:46:00+09:00",
-      "updated_at": "2026-12-24T14:46:00+09:00"
+      "updated_at": "2026-12-25T22:05:00+09:00"
     },
     {
       "id": "T02",
       "owner": "muse",
-      "status": "todo",
+      "status": "in_progress",
       "title": "오늘 향수 편 영상 URL 공유",
-      "notes": "SILLAGE 추천글과 상호 링크로 연결할 향수 편 영상 URL을 muse-status.json의 perfume_video_url에 기록. 영상은 Muse, 향수 추천글은 oors(SILLAGE) 담당.",
+      "notes": "SILLAGE 추천글과 상호 링크로 연결할 향수 편 영상 URL을 muse-status.json의 perfume_video_url에 기록. 영상은 Muse, 향수 추천글은 oors(SILLAGE) 담당. → 2026-12-25 15:02 KST Muse 보고: 향수 편 영상 제작·게시 중, 완료 후 perfume_video_url 갱신 예정.",
       "created_at": "2026-12-24T14:46:00+09:00",
-      "updated_at": "2026-12-24T14:46:00+09:00"
+      "updated_at": "2026-12-25T22:05:00+09:00"
     },
     {
       "id": "T03",
