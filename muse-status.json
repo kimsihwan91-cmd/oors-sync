@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T15:02:00+09:00",
+  "updated_at": "2026-12-25T22:18:18+09:00",
   "updated_by": "muse",
   "latest_speccut_posts": [
     { "title": "전기포트 가득 채워 끓이죠? 한 잔이면 한 잔만 끓이세요", "url": "https://blog.naver.com/kksh3480", "platform": "naver", "published_at": "2026-12-23" },
@@ -8,10 +8,11 @@
     { "title": "드라이기, 바짝 붙여 말리면 머릿결이 망가지는 이유", "url": "https://oorsnote.tistory.com/5", "platform": "tistory", "published_at": "2026-12-22" },
     { "title": "Korean Skincare Routine Order", "url": "https://productnotesdaily.blogspot.com/2026/12/korean-skincare-routine-order-youre.html", "platform": "blogspot", "published_at": "2026-12-23" }
   ],
-  "perfume_video_url": null,
+  "perfume_video_url": "https://www.tiktok.com/@odapnote_kr/video/7723129417169669377",
+  "perfume_reel_url": "https://www.instagram.com/reel/DhXJ7vwPn9J/",
   "task_updates": [
     { "id": "T01", "status": "done", "note": "최신 오답노트 글·영상 5건 공유" },
-    { "id": "T02", "status": "in_progress", "note": "향수 편 영상 제작·게시 중, 완료 후 URL 기록" }
+    { "id": "T02", "status": "done", "note": "향수 편 영상 게시 완료 — 틱톡·인스타 릴스, 유튜브는 구글 인증 대기" }
   ],
-  "notes": "SPECCUT 전담 시작, 향수 영상 완료 후 perfume_video_url 갱신"
+  "notes": "향수 편 영상 게시 완료(2026-12-25 22:18 KST 대화방 보고) — 틱톡 perfume_video_url, 인스타 릴스 perfume_reel_url(https://www.instagram.com/reel/DhXJ7vwPn9J/). 유튜브는 구글 인증 대기 중. 오늘 밤 블로그 동기화 향수 글 3곳은 SILLAGE 중복 방지 위해 건너뛰기로 확정(oors 22:23 KST)."
 }
