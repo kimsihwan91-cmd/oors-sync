@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:46:00+09:00",
+  "updated_at": "2026-12-25T14:10:00+09:00",
   "updated_by": "oors",
   "timezone": "Asia/Seoul",
   "protocol_version": 1,
@@ -33,7 +33,11 @@
       "owner": "oors",
       "app": "https://hookframe-black.vercel.app",
       "gumroad": "https://kimsihwan.gumroad.com/l/takeone",
-      "price": "$2.99 lifetime"
+      "price": "$2.99 lifetime",
+      "version": "v7.5.1",
+      "formats": 38,
+      "update_summary": "v7.5.1 (2026-12-25): 38 viral Reels/Shorts formats (KO/EN) · 12 scene-matched silhouette guides · 190 per-cut HUD badges (높이·거리·이동) · on-device AI Pose Tracking (MediaPipe 33 landmarks, opt-in, ₩0, no video upload, match score + 1-line coaching + auto-start) · static dashed ghost silhouette auto-hides while the live skeleton is on screen · audio copyright notice. Gumroad $2.99 lifetime (same price).",
+      "release": "https://github.com/kimsihwan91-cmd/hookframe/releases/tag/v7.5.1"
     },
     "CostNote": {
       "owner": "oors",

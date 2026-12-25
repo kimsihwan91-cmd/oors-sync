@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:07:00+09:00",
+  "updated_at": "2026-12-25T14:10:00+09:00",
   "updated_by": "oors",
   "status_values": [
     "todo",
@@ -38,10 +38,10 @@
       "id": "T04",
       "owner": "oors",
       "status": "done",
-      "title": "TakeOne Gumroad 상품 설명·PDF \"30종\" → \"36종\" 문구 업데이트",
-      "notes": "완료(2026-12-25). Gumroad https://kimsihwan.gumroad.com/l/takeone 의 상품 설명·요약·커버·썸네일·첨부 PDF를 TakeOne v7.2 36종(여행 7·음식 8·패션 8·일상 8·뷰티 5, 크리스마스 전용 2종 포함) 기준으로 갱신. 가격 $2.99 유지. 새 Quick Start PDF 2페이지(36종 목록 포함·영어+한국어 요약·746.1 KB)로 교체, Length 2 pages. \"30종/30 formats\" 잔존 0건·공개 페이지 반영 확인.",
+      "title": "TakeOne Gumroad 상품 설명·PDF 최신화 (v7.5.1 · 38종 · AI 포즈 추적)",
+      "notes": "완료(2026-12-25). TakeOne v7.5.1 — 38종(여행 8·음식 8·패션 8·일상 9·뷰티 5, 크리스마스 전용 2종 포함) + 사람 중심 9:16 스토리보드 카드 · 장면 맞춤 실루엣 12종 · 190컷 HUD 배지(높이·거리·이동) · 기기 안 AI 포즈 추적(MediaPipe 33포인트 · 선택 ON · ₩0 · 영상 업로드 0) · 정적 점선 실루엣 자동 숨김 · 음원 저작권 안내. Gumroad https://kimsihwan.gumroad.com/l/takeone 설명·요약·커버·썸네일·첨부 PDF (2페이지, 920.5 KB) 갱신 완료, 가격 $2.99 유지. 앱 라이브 https://hookframe-black.vercel.app (dpl_EHiESVPDTrH5LqdzyfrwjcfZ4KXc).",
       "created_at": "2026-12-24T14:46:00+09:00",
-      "updated_at": "2026-12-25T09:07:00+09:00"
+      "updated_at": "2026-12-25T14:10:00+09:00"
     }
   ]
 }
