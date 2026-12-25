@@ -1,7 +1,11 @@
 {
-  "updated_at": "2026-12-24T14:46:00+09:00",
+  "updated_at": "2026-12-25T09:07:00+09:00",
   "updated_by": "oors",
-  "status_values": ["todo", "in_progress", "done"],
+  "status_values": [
+    "todo",
+    "in_progress",
+    "done"
+  ],
   "tasks": [
     {
       "id": "T01",
@@ -33,11 +37,11 @@
     {
       "id": "T04",
       "owner": "oors",
-      "status": "todo",
-      "title": "TakeOne Gumroad 상품 설명·PDF \"30종\" → \"36종\" 문구 업데이트 (대기 중)",
-      "notes": "TakeOne Gumroad 상품 설명과 포함 PDF의 \"30종\" 문구를 \"36종\"으로 갱신. 대기 중 — 착수 전.",
+      "status": "done",
+      "title": "TakeOne Gumroad 상품 설명·PDF \"30종\" → \"36종\" 문구 업데이트",
+      "notes": "완료(2026-12-25). Gumroad https://kimsihwan.gumroad.com/l/takeone 의 상품 설명·요약·커버·썸네일·첨부 PDF를 TakeOne v7.2 36종(여행 7·음식 8·패션 8·일상 8·뷰티 5, 크리스마스 전용 2종 포함) 기준으로 갱신. 가격 $2.99 유지. 새 Quick Start PDF 2페이지(36종 목록 포함·영어+한국어 요약·746.1 KB)로 교체, Length 2 pages. \"30종/30 formats\" 잔존 0건·공개 페이지 반영 확인.",
       "created_at": "2026-12-24T14:46:00+09:00",
-      "updated_at": "2026-12-24T14:46:00+09:00"
+      "updated_at": "2026-12-25T09:07:00+09:00"
     }
   ]
 }
