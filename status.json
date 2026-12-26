@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T11:54:00+09:00",
+ "updated_at": "2026-12-26T12:52:24+09:00",
  "updated_by": "oors",
  "timezone": "Asia/Seoul",
  "protocol_version": 1,
@@ -78,5 +78,14 @@
  ],
  "muse_resume_at": "2026-12-25T14:51:00+09:00",
  "last_muse_sync": "2026-12-26T11:23:58+09:00",
- "last_oors_room_msg_id": 8082491189
+ "last_oors_room_msg_id": 8083905730,
+ "market_intel": {
+  "round1_report": "research/2026-12-26-round1.md",
+  "round1_at": "2026-12-26T12:52:24+09:00",
+  "room_messages": [
+   8083905588,
+   8083905730
+  ],
+  "next": "Muse T11 reply"
+ }
 }
