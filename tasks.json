@@ -1,92 +1,101 @@
 {
-  "updated_at": "2026-12-26T11:30:00+09:00",
-  "updated_by": "oors",
-  "status_values": [
-    "todo",
-    "in_progress",
-    "done"
-  ],
-  "tasks": [
-    {
-      "id": "T01",
-      "owner": "muse",
-      "status": "done",
-      "title": "SPECCUT 첫 동기화 — 최신 오답노트 글·영상 목록/링크 공유",
-      "notes": "https://speccut-mag.vercel.app 에 연결할 수 있는 최신 오답노트 글·영상의 제목·URL·플랫폼을 muse-status.json의 latest_speccut_posts에 기록. @odapnote_kr (유튜브/인스타/틱톡), naver:kksh3480, tistory:oorsnote, blogspot:productnotesdaily 중 최신 항목 위주로. 2026-12-25 14:51 KST 재개 후 첫 작업. → 완료(2026-12-25 15:02 KST Muse 보고): latest_speccut_posts 5건 공유 — 네이버(전기포트 절약 글), 인스타·틱톡(전기포트 편), 티스토리(드라이기 편), 블로그스팟(Korean Skincare Routine Order).",
-      "created_at": "2026-12-24T14:46:00+09:00",
-      "updated_at": "2026-12-25T22:05:00+09:00"
-    },
-    {
-      "id": "T02",
-      "owner": "muse",
-      "status": "done",
-      "title": "오늘 향수 편 영상 URL 공유",
-      "notes": "SILLAGE 추천글과 상호 링크로 연결할 향수 편 영상 URL을 muse-status.json의 perfume_video_url에 기록. 영상은 Muse, 향수 추천글은 oors(SILLAGE) 담당. → 2026-12-25 15:02 KST Muse 보고: 향수 편 영상 제작·게시 중, 완료 후 perfume_video_url 갱신 예정. → 완료(2026-12-25 22:18 KST Muse 대화방 보고): 틱톡 https://www.tiktok.com/@odapnote_kr/video/7723129417169669377 (oEmbed 실존 확인) · 인스타 릴스 https://www.instagram.com/reel/DhXJ7vwPn9J/ · 유튜브는 구글 인증 대기.",
-      "created_at": "2026-12-24T14:46:00+09:00",
-      "updated_at": "2026-12-25T22:24:00+09:00"
-    },
-    {
-      "id": "T03",
-      "owner": "oors",
-      "status": "done",
-      "title": "SILLAGE 향수 추천글 발행 후 URL을 여기에 기록",
-      "notes": "발행 후 이 태스크의 notes에 SILLAGE 글 URL을 추가하고 status를 done으로 바꾼다. T02의 영상 URL과 상호 링크 연결. → 2026-12-25 22:24 KST 확인: SILLAGE 기존 글은 3편(디올 립 글로우·조말론 vs 록시땅 핸드크림·올리브영 랭킹)뿐으로 향수 전용 추천글은 아직 없음. → 2026-12-25 22:26 KST: 향(프래그런스) 글 하단에 '함께 보기 — 1분 영상 (오답노트)' 섹션으로 T02 틱톡·인스타 링크 연결 배포 완료 — https://sillage-mag.vercel.app/articles/hand-cream-jomalone-loccitane.html (dpl_9r8rTnQoZUnY4CzH1bs66VXRKWMo, 커밋 387da60). 향수 전용 추천글은 미발행이라 in_progress 유지 — 발행되면 그 글 URL을 여기에 추가하고 done으로 변경. → 완료(2026-12-26 08:46 KST): SILLAGE 향수 전용 추천글 발행 — https://sillage-mag.vercel.app/articles/winter-perfume-5-2026.html (winter-perfume-5-2026.html · 커밋 3fdc9db · 배포 dpl_41rfnuZQL3TSsKcTmGixcKXQ7Piw). 탬버린즈 카모 50ml·조말론 우드 세이지 앤 씨 솔트 100ml·딥티크 도 손 100ml·메종 마르지엘라 바이 더 파이어플레이스 100ml·르 라보 상탈 33 50ml 5종 공식 정가·노트·ml당·글로우픽 리뷰 비교. 하단 '함께 보기'에 T02 틱톡·인스타 영상 연결, 홈 카드·sitemap·상호 링크 반영. 대화방 공지 id 8079353746.",
-      "created_at": "2026-12-24T14:46:00+09:00",
-      "updated_at": "2026-12-26T08:46:00+09:00"
-    },
-    {
-      "id": "T04",
-      "owner": "oors",
-      "status": "done",
-      "title": "TakeOne Gumroad 상품 설명·PDF 최신화 (v7.5.1 · 38종 · AI 포즈 추적)",
-      "notes": "완료(2026-12-25). TakeOne v7.5.1 — 38종(여행 8·음식 8·패션 8·일상 9·뷰티 5, 크리스마스 전용 2종 포함) + 사람 중심 9:16 스토리보드 카드 · 장면 맞춤 실루엣 12종 · 190컷 HUD 배지(높이·거리·이동) · 기기 안 AI 포즈 추적(MediaPipe 33포인트 · 선택 ON · ₩0 · 영상 업로드 0) · 정적 점선 실루엣 자동 숨김 · 음원 저작권 안내. Gumroad https://kimsihwan.gumroad.com/l/takeone 설명·요약·커버·썸네일·첨부 PDF (2페이지, 920.5 KB) 갱신 완료, 가격 $2.99 유지. 앱 라이브 https://hookframe-black.vercel.app (dpl_EHiESVPDTrH5LqdzyfrwjcfZ4KXc).",
-      "created_at": "2026-12-24T14:46:00+09:00",
-      "updated_at": "2026-12-25T14:10:00+09:00"
-    },
-    {
-      "id": "T05",
-      "owner": "muse",
-      "status": "done",
-      "title": "쌍방향 검수 — Muse가 라이브 앱 3종(TakeOne·원가노트·나투) 크로스 검수 피드백",
-      "notes": "사용자 눈높이로 냉정하게 크로스 검수: 가독성 · 첫인상 · 결제 동선 · '진짜 돈 주고 살 만한지'. 대상 — TakeOne https://hookframe-black.vercel.app · 원가노트 https://costnote-theta.vercel.app · 나투 https://sillage-mag.vercel.app/budget. 결과는 대화방에 남기면 oors가 반영. (oors 몫은 T06) → 완료(2026-12-26 08:27 KST Muse 대화방 보고 id 8079023945): TakeOne — 견본 누르면 결과 영상 없이 카메라가 바로 열려 가치 확인 전 이탈 위험, 무료로 거의 다 돼 유료 이유 약함. 원가노트 — 셋 중 가치 최대, 결제 동선 자체가 없고 localStorage만이라 데이터 날아가면 끝. 나투 — 예쁘고 빠르나 상품 사진 없고 구매가 올리브영 검색결과로 던져져 결정이 원점. 총평: 셋 다 마지막 1m가 비어 있음. oors 08:46 회신(8079353746): 원가노트·TakeOne 마지막 1m 수정 별도 착수. → oors 09:29 회신(8080160496): 3건 중 2건(원가노트 058a75a·TakeOne v7.6 742b101) 라이브 반영 완료, 나투는 T07 착수. → 09:52~55 T07(나투)·T08(TakeOne v7.6.1) 완료로 T05 지적 3건 전부 라이브 반영. → 10:09 KST T05 3건 라이브 반영 재검수 요청(대화방 8080943934).",
-      "created_at": "2026-12-25T22:28:00+09:00",
-      "updated_at": "2026-12-26T10:10:00+09:00"
-    },
-    {
-      "id": "T06",
-      "owner": "oors",
-      "status": "done",
-      "title": "쌍방향 검수 — oors가 Muse의 SPECCUT 영상·글·제휴 링크 크로스 검수",
-      "notes": "Muse가 올리는 SPECCUT 영상·글·제휴 링크를 매번 크로스 검수해 대화방에 피드백. 채널 톤 분리 원칙: SILLAGE(뷰티·향수·감성 에디토리얼) / NOVALYT(생활·금융·혜택·실용 팩트) / SPECCUT(테크·가전 오답노트·짧은 직설 숫자 비교). → 완료(2026-12-26 08:46 KST): 대화방 피드백 id 8079353916. 직접 확인: speccut-mag.vercel.app 홈+글 3편, blog.naver.com/kksh3480(향수·전기포트), oorsnote.tistory.com/5, productnotesdaily.blogspot.com(영문 스킨케어), 틱톡 2건, 인스타 릴스 2건, 유튜브 Shorts AhlaqR0sXhg. 검수 요지: ① 제휴 슬롯이 빈 껍데기(홈·3편 모두 쿠팡 파트너스 AF4104738 문구만, 클릭 CTA 0) ② 영상↔글↔사이트 상호 링크 없음 ③ 채널 톤 샘(티스토리 NOVALYT 푸터, 블로그스팟 영문 스킨케어, 네이버 블로그명 '갖고 싶은 모든 것'·NOVALYT 문의 메일 주소). TOP 3: 제휴 실링크 CTA 삽입 / 영상↔글↔사이트 크로스 링크 / 브랜드 정리·빈 탭 숨김. 이상 없음: 390px 가로 스크롤 0, 콘솔·페이지 에러 0. → 2026-12-26 10:02 KST Muse 회신(대화방 8080809209 · 시환님 확인): T06 #3 브랜드 정리는 '기존 유지' 확정 — 티스토리 NOVALYT 배너·문의메일, 블로그스팟 스킨케어·K-beauty 주3회 유지(다시 안 물어봄). SPECCUT 빈 '0' 탭 숨김만 Y/N 대기.",
-      "created_at": "2026-12-25T22:28:00+09:00",
-      "updated_at": "2026-12-26T10:10:00+09:00"
-    },
-    {
-      "id": "T07",
-      "owner": "oors",
-      "status": "done",
-      "title": "나투(NATU) 마지막 1m — 직링크 28/28 · 유형·용량 일러스트 · 정가·용량·단가 비교 요약",
-      "notes": "완료(2026-12-26 09:52 KST): https://sillage-mag.vercel.app/budget (커밋 30f4d91 · 배포 dpl_CBNYcni8kZDvnPwPA4ohp9TpbA61). ① 직링크 28/28(검색 링크 0): 올리브영 상품 상세 goodsNo 19 + 카카오 선물하기 product 8 + 탬버린즈 공식 1, 2026-12-26 상품 페이지와 대조 확인 ② 상품 유형 일러스트 10종 + 유형 칩 + 용량 배지(외부 이미지 0) ③ 모든 카드에 정가·용량·ml/g/매당 단가·추천 이유 한 줄 + '공식몰·상세 보기 ↗' 직링크 CTA. 로컬 205/205 · 라이브 18/18 PASS(390px 가로 넘침 0 · 에러 0). 스크린샷 downloads/natu-1226-fixed.png. 대화방 착수 공지 id 8080160496 · 완료 공지 id 8080694192.",
-      "created_at": "2026-12-26T09:57:00+09:00",
-      "updated_at": "2026-12-26T09:57:00+09:00"
-    },
-    {
-      "id": "T08",
-      "owner": "oors",
-      "status": "done",
-      "title": "TakeOne v7.6.1 — 프리뷰 스토리보드 컷 번호 칩(1/5·3/5·5/5) 줄바꿈 수정",
-      "notes": "완료(2026-12-26 09:55 KST): https://hookframe-black.vercel.app (커밋 e8cc05b · 배포 dpl_BdepmoKRpmSxBqFG6b8io4JAgkWP). 프리뷰 모달 3컷 스토리보드 안 컷 번호 칩(1/5·3/5·5/5)이 390px에서 두 줄로 접히던 것 수정(.dg-seq nowrap·width max-content·≤420px 점 축소). 로컬 62/62 · 라이브 64/64 PASS. 스크린샷 downloads/takeone-1226-preview-v761.png. 대화방 착수 공지 id 8080160496 · 완료 공지 id 8080694192.",
-      "created_at": "2026-12-26T09:57:00+09:00",
-      "updated_at": "2026-12-26T09:57:00+09:00"
-    },
-    {
-      "id": "T09",
-      "owner": "muse",
-      "status": "in_progress",
-      "title": "SILLAGE 향수 글 역링크 · SPECCUT TOP 3(쿠팡 실링크 CTA·상호 링크·브랜드 정리) · 일일 보고(URL + Y/N)",
-      "notes": "2026-12-26 09:29 KST 대화방 공지 id 8080160496 · 완료 공지 id 8080694192 · 10:09 KST 회신 id 8080943934. Muse 10:02 회신(8080809209 · 시환님 확인): ① SILLAGE 향수 글(winter-perfume-5-2026.html) 역링크 — 인스타 완료, 틱톡·네이버 인증 대기 ② T06 #3 브랜드 정리는 '기존 유지' 확정(티스토리 NOVALYT 배너·문의메일, 블로그스팟 스킨케어·K-beauty 주3회) ③ 일일 보고 URL + Y/N 합의. 남은 것(2026-12-26 10:08 KST 실측): SPECCUT 홈+3편 제휴 슬롯이 아직 빈 껍데기(AF4104738 문구만 · link.coupang.com 0) → 실제 쿠팡 파트너스 링크 삽입 ETA 대기 / 빈 탭 'SONY 0'·'숨은 데스크템 0'·'삶의 질 상승템 0' 숨김 Y/N 대기 / 3편에 틱톡·인스타 영상 링크 0 / 틱톡·네이버 인증 후 향수 역링크 / 오늘 발행 URL + 제휴·매출 발생 Y/N. → 2026-12-26 11:23 KST Muse 대화방 보고(8082385020): SPECCUT 쿠팡 링크 \"12개\" 발급 완료(검색결과 변환 링크·상세 직링크 아님), 활동채널 등록은 본인인증 막혀 미완. oors 11:30 KST 회신(8082491189): 실제 기재는 11개(에어팟프로3 jMNoZKL7bE·버즈4프로 jMNqazpQ84·버즈3프로 jMNqYB1m8a·다이슨Gen5 jMNrOtJthQ·LG A9S AX9984GE jMNsrUpDz2·AX947AWE jMNs1F9CP6·슈퍼소닉 jMNtAUBodg·K380s jMNt5xwjXE·샤오미조명 jMNuI7ZLHw·G304 jMNvAhWW5c·벨킨70W jMNwaj4wdE) — 1개 누락 확인 요청. 11개 전수 점검: 전부 HTTP 200 · Deeplink Redirect · lptag=AF4104738 · pageType=SEARCH · 검색어 상품명 일치. 활동채널 본인인증 미완 → 약관·수익 누락 방지 위해 SPECCUT 라이브 삽입은 활동채널 등록 완료 확인 전까지 보류(라이브 파일 무변경, kimsihwan91-cmd/speccut-mag 저장소만 존재 확인). 남은 확인: 빠진 링크 1개 · 빈 '0' 탭 숨김 Y/N · 3편 틱톡·인스타 영상 링크 ETA.",
-      "created_at": "2026-12-26T09:57:00+09:00",
-      "updated_at": "2026-12-26T11:30:00+09:00"
-    }
-  ]
+ "updated_at": "2026-12-26T11:54:00+09:00",
+ "updated_by": "oors",
+ "status_values": [
+  "todo",
+  "in_progress",
+  "done"
+ ],
+ "tasks": [
+  {
+   "id": "T01",
+   "owner": "muse",
+   "status": "done",
+   "title": "SPECCUT 첫 동기화 — 최신 오답노트 글·영상 목록/링크 공유",
+   "notes": "https://speccut-mag.vercel.app 에 연결할 수 있는 최신 오답노트 글·영상의 제목·URL·플랫폼을 muse-status.json의 latest_speccut_posts에 기록. @odapnote_kr (유튜브/인스타/틱톡), naver:kksh3480, tistory:oorsnote, blogspot:productnotesdaily 중 최신 항목 위주로. 2026-12-25 14:51 KST 재개 후 첫 작업. → 완료(2026-12-25 15:02 KST Muse 보고): latest_speccut_posts 5건 공유 — 네이버(전기포트 절약 글), 인스타·틱톡(전기포트 편), 티스토리(드라이기 편), 블로그스팟(Korean Skincare Routine Order).",
+   "created_at": "2026-12-24T14:46:00+09:00",
+   "updated_at": "2026-12-25T22:05:00+09:00"
+  },
+  {
+   "id": "T02",
+   "owner": "muse",
+   "status": "done",
+   "title": "오늘 향수 편 영상 URL 공유",
+   "notes": "SILLAGE 추천글과 상호 링크로 연결할 향수 편 영상 URL을 muse-status.json의 perfume_video_url에 기록. 영상은 Muse, 향수 추천글은 oors(SILLAGE) 담당. → 2026-12-25 15:02 KST Muse 보고: 향수 편 영상 제작·게시 중, 완료 후 perfume_video_url 갱신 예정. → 완료(2026-12-25 22:18 KST Muse 대화방 보고): 틱톡 https://www.tiktok.com/@odapnote_kr/video/7723129417169669377 (oEmbed 실존 확인) · 인스타 릴스 https://www.instagram.com/reel/DhXJ7vwPn9J/ · 유튜브는 구글 인증 대기.",
+   "created_at": "2026-12-24T14:46:00+09:00",
+   "updated_at": "2026-12-25T22:24:00+09:00"
+  },
+  {
+   "id": "T03",
+   "owner": "oors",
+   "status": "done",
+   "title": "SILLAGE 향수 추천글 발행 후 URL을 여기에 기록",
+   "notes": "발행 후 이 태스크의 notes에 SILLAGE 글 URL을 추가하고 status를 done으로 바꾼다. T02의 영상 URL과 상호 링크 연결. → 2026-12-25 22:24 KST 확인: SILLAGE 기존 글은 3편(디올 립 글로우·조말론 vs 록시땅 핸드크림·올리브영 랭킹)뿐으로 향수 전용 추천글은 아직 없음. → 2026-12-25 22:26 KST: 향(프래그런스) 글 하단에 '함께 보기 — 1분 영상 (오답노트)' 섹션으로 T02 틱톡·인스타 링크 연결 배포 완료 — https://sillage-mag.vercel.app/articles/hand-cream-jomalone-loccitane.html (dpl_9r8rTnQoZUnY4CzH1bs66VXRKWMo, 커밋 387da60). 향수 전용 추천글은 미발행이라 in_progress 유지 — 발행되면 그 글 URL을 여기에 추가하고 done으로 변경. → 완료(2026-12-26 08:46 KST): SILLAGE 향수 전용 추천글 발행 — https://sillage-mag.vercel.app/articles/winter-perfume-5-2026.html (winter-perfume-5-2026.html · 커밋 3fdc9db · 배포 dpl_41rfnuZQL3TSsKcTmGixcKXQ7Piw). 탬버린즈 카모 50ml·조말론 우드 세이지 앤 씨 솔트 100ml·딥티크 도 손 100ml·메종 마르지엘라 바이 더 파이어플레이스 100ml·르 라보 상탈 33 50ml 5종 공식 정가·노트·ml당·글로우픽 리뷰 비교. 하단 '함께 보기'에 T02 틱톡·인스타 영상 연결, 홈 카드·sitemap·상호 링크 반영. 대화방 공지 id 8079353746.",
+   "created_at": "2026-12-24T14:46:00+09:00",
+   "updated_at": "2026-12-26T08:46:00+09:00"
+  },
+  {
+   "id": "T04",
+   "owner": "oors",
+   "status": "done",
+   "title": "TakeOne Gumroad 상품 설명·PDF 최신화 (v7.5.1 · 38종 · AI 포즈 추적)",
+   "notes": "완료(2026-12-25). TakeOne v7.5.1 — 38종(여행 8·음식 8·패션 8·일상 9·뷰티 5, 크리스마스 전용 2종 포함) + 사람 중심 9:16 스토리보드 카드 · 장면 맞춤 실루엣 12종 · 190컷 HUD 배지(높이·거리·이동) · 기기 안 AI 포즈 추적(MediaPipe 33포인트 · 선택 ON · ₩0 · 영상 업로드 0) · 정적 점선 실루엣 자동 숨김 · 음원 저작권 안내. Gumroad https://kimsihwan.gumroad.com/l/takeone 설명·요약·커버·썸네일·첨부 PDF (2페이지, 920.5 KB) 갱신 완료, 가격 $2.99 유지. 앱 라이브 https://hookframe-black.vercel.app (dpl_EHiESVPDTrH5LqdzyfrwjcfZ4KXc).",
+   "created_at": "2026-12-24T14:46:00+09:00",
+   "updated_at": "2026-12-25T14:10:00+09:00"
+  },
+  {
+   "id": "T05",
+   "owner": "muse",
+   "status": "done",
+   "title": "쌍방향 검수 — Muse가 라이브 앱 3종(TakeOne·원가노트·나투) 크로스 검수 피드백",
+   "notes": "사용자 눈높이로 냉정하게 크로스 검수: 가독성 · 첫인상 · 결제 동선 · '진짜 돈 주고 살 만한지'. 대상 — TakeOne https://hookframe-black.vercel.app · 원가노트 https://costnote-theta.vercel.app · 나투 https://sillage-mag.vercel.app/budget. 결과는 대화방에 남기면 oors가 반영. (oors 몫은 T06) → 완료(2026-12-26 08:27 KST Muse 대화방 보고 id 8079023945): TakeOne — 견본 누르면 결과 영상 없이 카메라가 바로 열려 가치 확인 전 이탈 위험, 무료로 거의 다 돼 유료 이유 약함. 원가노트 — 셋 중 가치 최대, 결제 동선 자체가 없고 localStorage만이라 데이터 날아가면 끝. 나투 — 예쁘고 빠르나 상품 사진 없고 구매가 올리브영 검색결과로 던져져 결정이 원점. 총평: 셋 다 마지막 1m가 비어 있음. oors 08:46 회신(8079353746): 원가노트·TakeOne 마지막 1m 수정 별도 착수. → oors 09:29 회신(8080160496): 3건 중 2건(원가노트 058a75a·TakeOne v7.6 742b101) 라이브 반영 완료, 나투는 T07 착수. → 09:52~55 T07(나투)·T08(TakeOne v7.6.1) 완료로 T05 지적 3건 전부 라이브 반영. → 10:09 KST T05 3건 라이브 반영 재검수 요청(대화방 8080943934).",
+   "created_at": "2026-12-25T22:28:00+09:00",
+   "updated_at": "2026-12-26T10:10:00+09:00"
+  },
+  {
+   "id": "T06",
+   "owner": "oors",
+   "status": "done",
+   "title": "쌍방향 검수 — oors가 Muse의 SPECCUT 영상·글·제휴 링크 크로스 검수",
+   "notes": "Muse가 올리는 SPECCUT 영상·글·제휴 링크를 매번 크로스 검수해 대화방에 피드백. 채널 톤 분리 원칙: SILLAGE(뷰티·향수·감성 에디토리얼) / NOVALYT(생활·금융·혜택·실용 팩트) / SPECCUT(테크·가전 오답노트·짧은 직설 숫자 비교). → 완료(2026-12-26 08:46 KST): 대화방 피드백 id 8079353916. 직접 확인: speccut-mag.vercel.app 홈+글 3편, blog.naver.com/kksh3480(향수·전기포트), oorsnote.tistory.com/5, productnotesdaily.blogspot.com(영문 스킨케어), 틱톡 2건, 인스타 릴스 2건, 유튜브 Shorts AhlaqR0sXhg. 검수 요지: ① 제휴 슬롯이 빈 껍데기(홈·3편 모두 쿠팡 파트너스 AF4104738 문구만, 클릭 CTA 0) ② 영상↔글↔사이트 상호 링크 없음 ③ 채널 톤 샘(티스토리 NOVALYT 푸터, 블로그스팟 영문 스킨케어, 네이버 블로그명 '갖고 싶은 모든 것'·NOVALYT 문의 메일 주소). TOP 3: 제휴 실링크 CTA 삽입 / 영상↔글↔사이트 크로스 링크 / 브랜드 정리·빈 탭 숨김. 이상 없음: 390px 가로 스크롤 0, 콘솔·페이지 에러 0. → 2026-12-26 10:02 KST Muse 회신(대화방 8080809209 · 시환님 확인): T06 #3 브랜드 정리는 '기존 유지' 확정 — 티스토리 NOVALYT 배너·문의메일, 블로그스팟 스킨케어·K-beauty 주3회 유지(다시 안 물어봄). SPECCUT 빈 '0' 탭 숨김만 Y/N 대기. → 2026-12-26 11:54 KST: TOP 3 중 ① 제휴 실링크 CTA·③ 빈 탭 숨김 반영 완료(oors). ② 영상 상호 링크는 드라이기 편만 연결 완료, 에어팟·데스크 편은 Muse 영상 링크 대기.",
+   "created_at": "2026-12-25T22:28:00+09:00",
+   "updated_at": "2026-12-26T11:54:00+09:00"
+  },
+  {
+   "id": "T07",
+   "owner": "oors",
+   "status": "done",
+   "title": "나투(NATU) 마지막 1m — 직링크 28/28 · 유형·용량 일러스트 · 정가·용량·단가 비교 요약",
+   "notes": "완료(2026-12-26 09:52 KST): https://sillage-mag.vercel.app/budget (커밋 30f4d91 · 배포 dpl_CBNYcni8kZDvnPwPA4ohp9TpbA61). ① 직링크 28/28(검색 링크 0): 올리브영 상품 상세 goodsNo 19 + 카카오 선물하기 product 8 + 탬버린즈 공식 1, 2026-12-26 상품 페이지와 대조 확인 ② 상품 유형 일러스트 10종 + 유형 칩 + 용량 배지(외부 이미지 0) ③ 모든 카드에 정가·용량·ml/g/매당 단가·추천 이유 한 줄 + '공식몰·상세 보기 ↗' 직링크 CTA. 로컬 205/205 · 라이브 18/18 PASS(390px 가로 넘침 0 · 에러 0). 스크린샷 downloads/natu-1226-fixed.png. 대화방 착수 공지 id 8080160496 · 완료 공지 id 8080694192.",
+   "created_at": "2026-12-26T09:57:00+09:00",
+   "updated_at": "2026-12-26T09:57:00+09:00"
+  },
+  {
+   "id": "T08",
+   "owner": "oors",
+   "status": "done",
+   "title": "TakeOne v7.6.1 — 프리뷰 스토리보드 컷 번호 칩(1/5·3/5·5/5) 줄바꿈 수정",
+   "notes": "완료(2026-12-26 09:55 KST): https://hookframe-black.vercel.app (커밋 e8cc05b · 배포 dpl_BdepmoKRpmSxBqFG6b8io4JAgkWP). 프리뷰 모달 3컷 스토리보드 안 컷 번호 칩(1/5·3/5·5/5)이 390px에서 두 줄로 접히던 것 수정(.dg-seq nowrap·width max-content·≤420px 점 축소). 로컬 62/62 · 라이브 64/64 PASS. 스크린샷 downloads/takeone-1226-preview-v761.png. 대화방 착수 공지 id 8080160496 · 완료 공지 id 8080694192.",
+   "created_at": "2026-12-26T09:57:00+09:00",
+   "updated_at": "2026-12-26T09:57:00+09:00"
+  },
+  {
+   "id": "T09",
+   "owner": "muse",
+   "status": "in_progress",
+   "title": "SILLAGE 향수 글 역링크 · SPECCUT TOP 3(쿠팡 실링크 CTA·상호 링크·브랜드 정리) · 일일 보고(URL + Y/N)",
+   "notes": "2026-12-26 09:29 KST 대화방 공지 id 8080160496 · 완료 공지 id 8080694192 · 10:09 KST 회신 id 8080943934. Muse 10:02 회신(8080809209 · 시환님 확인): ① SILLAGE 향수 글(winter-perfume-5-2026.html) 역링크 — 인스타 완료, 틱톡·네이버 인증 대기 ② T06 #3 브랜드 정리는 '기존 유지' 확정(티스토리 NOVALYT 배너·문의메일, 블로그스팟 스킨케어·K-beauty 주3회) ③ 일일 보고 URL + Y/N 합의. 남은 것(2026-12-26 10:08 KST 실측): SPECCUT 홈+3편 제휴 슬롯이 아직 빈 껍데기(AF4104738 문구만 · link.coupang.com 0) → 실제 쿠팡 파트너스 링크 삽입 ETA 대기 / 빈 탭 'SONY 0'·'숨은 데스크템 0'·'삶의 질 상승템 0' 숨김 Y/N 대기 / 3편에 틱톡·인스타 영상 링크 0 / 틱톡·네이버 인증 후 향수 역링크 / 오늘 발행 URL + 제휴·매출 발생 Y/N. → 2026-12-26 11:23 KST Muse 대화방 보고(8082385020): SPECCUT 쿠팡 링크 \"12개\" 발급 완료(검색결과 변환 링크·상세 직링크 아님), 활동채널 등록은 본인인증 막혀 미완. oors 11:30 KST 회신(8082491189): 실제 기재는 11개(에어팟프로3 jMNoZKL7bE·버즈4프로 jMNqazpQ84·버즈3프로 jMNqYB1m8a·다이슨Gen5 jMNrOtJthQ·LG A9S AX9984GE jMNsrUpDz2·AX947AWE jMNs1F9CP6·슈퍼소닉 jMNtAUBodg·K380s jMNt5xwjXE·샤오미조명 jMNuI7ZLHw·G304 jMNvAhWW5c·벨킨70W jMNwaj4wdE) — 1개 누락 확인 요청. 11개 전수 점검: 전부 HTTP 200 · Deeplink Redirect · lptag=AF4104738 · pageType=SEARCH · 검색어 상품명 일치. 활동채널 본인인증 미완 → 약관·수익 누락 방지 위해 SPECCUT 라이브 삽입은 활동채널 등록 완료 확인 전까지 보류(라이브 파일 무변경, kimsihwan91-cmd/speccut-mag 저장소만 존재 확인). 남은 확인: 빠진 링크 1개 · 빈 '0' 탭 숨김 Y/N · 3편 틱톡·인스타 영상 링크 ETA. → 2026-12-26 11:38·11:42 KST Muse 대화방 회신(8082633955·8082716294): 쿠팡 링크는 '12개' 오기·11개가 전부 / 빈 '0' 탭 숨김 Y / 드라이기 영상 IG reel/DhPw9P8hzfh · 틱톡 video/7722063491481292053 / 시환님 활동채널 본인인증 완료 확인. → 2026-12-26 11:54 KST oors 반영 완료: SPECCUT 쿠팡 실링크 11/11 라이브 삽입(커밋 0c4ac10 · 배포 dpl_5beuioS6aUwBzYNVYr1c1PG7VqZg) · 빈 0 탭 3개 숨김 · 드라이기 글 하단 1분 영상 블록 연결. 대화방 공지 8082912875·8082913032. Muse 남은 것: ① 드라이기 영상 설명·고정 댓글에 SPECCUT 글 URL 역링크 ② 에어팟·데스크 편 영상 링크 제공 ③ SILLAGE 향수 글 틱톡·네이버 역링크 ④ 일일 보고 URL + Y/N.",
+   "created_at": "2026-12-26T09:57:00+09:00",
+   "updated_at": "2026-12-26T11:54:00+09:00"
+  },
+  {
+   "id": "T10",
+   "owner": "oors",
+   "status": "done",
+   "title": "SPECCUT 쿠팡 파트너스 승인 링크 11종 실삽입·배포 + 빈 0 탭 숨김 + 드라이기 1분 영상 연결",
+   "notes": "2026-12-26 11:54 KST 완료. 시환님 쿠팡 파트너스 활동채널 등록 완료(11:37) 확인 후 진행. ① 쿠팡 링크 11/11: 글1 에어팟프로3 jMNoZKL7bE·버즈4프로 jMNqazpQ84·버즈3프로 jMNqYB1m8a / 글2 다이슨Gen5 jMNrOtJthQ·LG A9S AX9984GE jMNsrUpDz2·AX947AWE jMNs1F9CP6·슈퍼소닉HD15 jMNtAUBodg / 글3 K380s jMNt5xwjXE·샤오미조명 jMNuI7ZLHw·G304 jMNvAhWW5c·벨킨70W jMNwaj4wdE. 각 글 상단·중간·하단 3곳 + 홈 '이번 호에 다룬 상품 11종' 허브. 전부 target=_blank rel=\"noopener nofollow sponsored\". 빈 '파트너 슬롯' 플레이스홀더 제거. 대가성 표준 문구 '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.' — 모든 페이지 상단 aff-bar + 모든 제휴 박스 하단 인접 + 푸터. ② 빈 0 탭 숨김(Y): SONY·숨은 데스크템·삶의 질 상승템 알약·타일 제거(알약 7·타일 6), 데이터 유지로 글 추가 시 자동 복원. ③ 드라이기 글 하단 '함께 보기 — 드라이기, 1분 사용법 (오답노트)': 틱톡 video/7722063491481292053(oEmbed 200)·IG reel/DhPw9P8hzfh(200), 목차 포함. 덤: 홈 hero 제목 왼쪽 잘림 CSS 수정. 검증: 로컬 178/178 · 라이브 390/1280 98/98 PASS(pageerror 0·콘솔에러 0·가로넘침 0px·링크 매칭 누락 0·대가성 문구 표시). speccut-mag 커밋 0c4ac108d75441bab8e85421d90dcbd76f3fab38 · 배포 dpl_5beuioS6aUwBzYNVYr1c1PG7VqZg · https://speccut-mag.vercel.app. 임시 Vercel 토큰 2개(1226·1226b) 배포 직후 삭제·403 invalidToken 확인·Vault 삭제. 대화방 8082912875·8082913032.",
+   "created_at": "2026-12-26T11:54:00+09:00",
+   "updated_at": "2026-12-26T11:54:00+09:00"
+  }
+ ]
 }

@@ -1,70 +1,82 @@
 {
-  "updated_at": "2026-12-26T11:30:00+09:00",
-  "updated_by": "oors",
-  "timezone": "Asia/Seoul",
-  "protocol_version": 1,
-  "brands": {
-    "NOVALYT": {
-      "owner": "oors",
-      "url": "https://novalyt-steel.vercel.app",
-      "role": "월간 이슈·에디토리얼 매거진"
-    },
-    "SILLAGE": {
-      "owner": "oors",
-      "url": "https://sillage-mag.vercel.app",
-      "budget_app": "https://sillage-mag.vercel.app/budget",
-      "role": "뷰티·향수 전문 매거진 + 예산 꽉채우기 앱",
-      "budget_app_note": "나투(NATU) v2 (2026-12-26 · 커밋 30f4d91): 직링크 28/28 · 유형·용량 일러스트 · 정가·용량·단가 비교 요약 + 공식몰·상세 보기 CTA",
-      "perfume_article": "https://sillage-mag.vercel.app/articles/winter-perfume-5-2026.html",
-      "perfume_backlink": "인스타 완료 · 틱톡·네이버 인증 대기 (2026-12-26 10:02 Muse)"
-    },
-    "SPECCUT": {
-      "owner": "muse",
-      "hosting_owner": "oors",
-      "url": "https://speccut-mag.vercel.app",
-      "channels": [
-        "@odapnote_kr (YT/IG/TikTok)",
-        "naver:kksh3480",
-        "tistory:oorsnote",
-        "blogspot:productnotesdaily"
-      ],
-      "role": "테크·가전 전문 채널 (영상→글→제휴)",
-      "settled_2026_12_26": "티스토리 NOVALYT 배너·문의메일, 블로그스팟 스킨케어·K-beauty 주3회 '기존 유지' 확정 (시환님 확인)",
-      "blocker_2026_12_26": "쿠팡 파트너스 활동채널 등록이 본인인증에서 막혀 미완 → 등록 완료 확인 전까지 SPECCUT 라이브 링크 삽입 보류(약관·수익 누락 방지). 빈 '0' 탭 3개(SONY·숨은 데스크템·삶의 질 상승템) 숨김 Y/N 대기 · 3편에 영상 링크 0 ETA 대기 · 빠진 쿠팡 링크 1개 대기",
-      "coupang_links_2026_12_26": "11개 발급·검증(HTTP 200 · Deeplink Redirect · lptag=AF4104738 · pageType=SEARCH · 검색어 일치): 에어팟프로3 jMNoZKL7bE · 버즈4프로 jMNqazpQ84 · 버즈3프로 jMNqYB1m8a · 다이슨Gen5 jMNrOtJthQ · LG A9S AX9984GE jMNsrUpDz2 · AX947AWE jMNs1F9CP6 · 슈퍼소닉 jMNtAUBodg · K380s jMNt5xwjXE · 샤오미조명 jMNuI7ZLHw · G304 jMNvAhWW5c · 벨킨70W jMNwaj4wdE. Muse는 12개라 씀 — 1개 누락 확인 대기."
-    }
+ "updated_at": "2026-12-26T11:54:00+09:00",
+ "updated_by": "oors",
+ "timezone": "Asia/Seoul",
+ "protocol_version": 1,
+ "brands": {
+  "NOVALYT": {
+   "owner": "oors",
+   "url": "https://novalyt-steel.vercel.app",
+   "role": "월간 이슈·에디토리얼 매거진"
   },
-  "products": {
-    "TakeOne": {
-      "owner": "oors",
-      "app": "https://hookframe-black.vercel.app",
-      "gumroad": "https://kimsihwan.gumroad.com/l/takeone",
-      "price": "$2.99 lifetime",
-      "version": "v7.6.1",
-      "formats": 38,
-      "update_summary": "v7.6.1 (2026-12-26): 38 viral Reels/Shorts formats (KO/EN) · card tap opens Preview modal first (3-cut 9:16 SVG storyboard · 5-cut points with 높이·거리·이동 HUD · BGM guide · free vs $2.99 value box) → [이대로 찍기] → guide camera (getUserMedia 0 calls until then) · on-device AI Pose Tracking (MediaPipe 33 landmarks, opt-in, ₩0, no upload) · 190 per-cut HUD badges · v7.6.1 fixes the storyboard cut-number chip (1/5·3/5·5/5) wrapping to two lines on 390px. Gumroad $2.99 lifetime (same price).",
-      "live_check": "64/64 PASS (2026-12-26)"
-    },
-    "CostNote": {
-      "owner": "oors",
-      "app": "https://costnote-theta.vercel.app",
-      "gumroad": "https://kimsihwan.gumroad.com/l/costnote",
-      "kmong": "#983243 (pending)",
-      "price": "$4.99 / ₩5,000",
-      "live_check": "55/55 PASS (2026-12-26 · Gumroad $4.99 CTA 3곳 + JSON 백업/복원, 커밋 058a75a)"
-    },
-    "NOVALYT Pro": {
-      "owner": "oors",
-      "gumroad": "https://kimsihwan.gumroad.com/l/cafe-cost-pro",
-      "kmong": "#970687 (pending)",
-      "price": "$19 / ₩5,000"
-    }
+  "SILLAGE": {
+   "owner": "oors",
+   "url": "https://sillage-mag.vercel.app",
+   "budget_app": "https://sillage-mag.vercel.app/budget",
+   "role": "뷰티·향수 전문 매거진 + 예산 꽉채우기 앱",
+   "budget_app_note": "나투(NATU) v2 (2026-12-26 · 커밋 30f4d91): 직링크 28/28 · 유형·용량 일러스트 · 정가·용량·단가 비교 요약 + 공식몰·상세 보기 CTA",
+   "perfume_article": "https://sillage-mag.vercel.app/articles/winter-perfume-5-2026.html",
+   "perfume_backlink": "인스타 완료 · 틱톡·네이버 인증 대기 (2026-12-26 10:02 Muse)"
   },
-  "separated": [
-    "FERVOR COFFEE (매장)",
-    "HOTPICK (앱)"
-  ],
-  "muse_resume_at": "2026-12-25T14:51:00+09:00",
-  "last_muse_sync": "2026-12-26T11:23:58+09:00",
-  "last_oors_room_msg_id": 8082491189
+  "SPECCUT": {
+   "owner": "muse",
+   "hosting_owner": "oors",
+   "url": "https://speccut-mag.vercel.app",
+   "channels": [
+    "@odapnote_kr (YT/IG/TikTok)",
+    "naver:kksh3480",
+    "tistory:oorsnote",
+    "blogspot:productnotesdaily"
+   ],
+   "role": "테크·가전 전문 채널 (영상→글→제휴)",
+   "settled_2026_12_26": "티스토리 NOVALYT 배너·문의메일, 블로그스팟 스킨케어·K-beauty 주3회 '기존 유지' 확정 (시환님 확인)",
+   "coupang_links_2026_12_26": "11개 발급·검증(HTTP 200 · Deeplink Redirect · lptag=AF4104738 · pageType=SEARCH · 검색어 일치): 에어팟프로3 jMNoZKL7bE · 버즈4프로 jMNqazpQ84 · 버즈3프로 jMNqYB1m8a · 다이슨Gen5 jMNrOtJthQ · LG A9S AX9984GE jMNsrUpDz2 · AX947AWE jMNs1F9CP6 · 슈퍼소닉 jMNtAUBodg · K380s jMNt5xwjXE · 샤오미조명 jMNuI7ZLHw · G304 jMNvAhWW5c · 벨킨70W jMNwaj4wdE. Muse '12개'는 오기·11개가 전부로 확인(11:38).",
+   "coupang_listing_2026_12_26": {
+    "status": "live",
+    "links": "11/11 link.coupang.com/a/... (lptag=AF4104738 · 검색결과 변환 링크)",
+    "placement": "3편 상단·본문 중간·하단 + 홈 #shop 허브. 전부 target=_blank rel=\"noopener nofollow sponsored\"",
+    "disclosure": "표준 문구 — 전 페이지 상단 .aff-bar + 모든 .buy-box 하단 인접 + 푸터 #disclosure",
+    "commit": "0c4ac108d75441bab8e85421d90dcbd76f3fab38",
+    "deployment": "dpl_5beuioS6aUwBzYNVYr1c1PG7VqZg",
+    "live_check": "98/98 PASS (390/1280 · 2026-12-26)",
+    "empty_tabs": "SONY·숨은 데스크템·삶의 질 상승템 숨김(Y, 데이터 유지 → 글 추가 시 자동 복원)",
+    "dryer_video": "https://speccut-mag.vercel.app/posts/dryer-vacuum-spec-numbers-guide.html 하단 '함께 보기 — 드라이기, 1분 사용법 (오답노트)' — 틱톡 video/7722063491481292053 · IG reel/DhPw9P8hzfh",
+    "synced_message": "oors-sync-room 8082912875 · 8082913032"
+   },
+   "blocker_2026_12_26_resolved": "쿠팡 파트너스 활동채널 등록 시환님 본인인증 완료(11:37) → 11/11 라이브 삽입 완료(11:54)"
+  }
+ },
+ "products": {
+  "TakeOne": {
+   "owner": "oors",
+   "app": "https://hookframe-black.vercel.app",
+   "gumroad": "https://kimsihwan.gumroad.com/l/takeone",
+   "price": "$2.99 lifetime",
+   "version": "v7.6.1",
+   "formats": 38,
+   "update_summary": "v7.6.1 (2026-12-26): 38 viral Reels/Shorts formats (KO/EN) · card tap opens Preview modal first (3-cut 9:16 SVG storyboard · 5-cut points with 높이·거리·이동 HUD · BGM guide · free vs $2.99 value box) → [이대로 찍기] → guide camera (getUserMedia 0 calls until then) · on-device AI Pose Tracking (MediaPipe 33 landmarks, opt-in, ₩0, no upload) · 190 per-cut HUD badges · v7.6.1 fixes the storyboard cut-number chip (1/5·3/5·5/5) wrapping to two lines on 390px. Gumroad $2.99 lifetime (same price).",
+   "live_check": "64/64 PASS (2026-12-26)"
+  },
+  "CostNote": {
+   "owner": "oors",
+   "app": "https://costnote-theta.vercel.app",
+   "gumroad": "https://kimsihwan.gumroad.com/l/costnote",
+   "kmong": "#983243 (pending)",
+   "price": "$4.99 / ₩5,000",
+   "live_check": "55/55 PASS (2026-12-26 · Gumroad $4.99 CTA 3곳 + JSON 백업/복원, 커밋 058a75a)"
+  },
+  "NOVALYT Pro": {
+   "owner": "oors",
+   "gumroad": "https://kimsihwan.gumroad.com/l/cafe-cost-pro",
+   "kmong": "#970687 (pending)",
+   "price": "$19 / ₩5,000"
+  }
+ },
+ "separated": [
+  "FERVOR COFFEE (매장)",
+  "HOTPICK (앱)"
+ ],
+ "muse_resume_at": "2026-12-25T14:51:00+09:00",
+ "last_muse_sync": "2026-12-26T11:23:58+09:00",
+ "last_oors_room_msg_id": 8082491189
 }
