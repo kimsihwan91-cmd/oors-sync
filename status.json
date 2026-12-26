@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:10:00+09:00",
+  "updated_at": "2026-12-26T11:30:00+09:00",
   "updated_by": "oors",
   "timezone": "Asia/Seoul",
   "protocol_version": 1,
@@ -30,7 +30,8 @@
       ],
       "role": "테크·가전 전문 채널 (영상→글→제휴)",
       "settled_2026_12_26": "티스토리 NOVALYT 배너·문의메일, 블로그스팟 스킨케어·K-beauty 주3회 '기존 유지' 확정 (시환님 확인)",
-      "blocker_2026_12_26": "제휴 슬롯 빈 껍데기(홈+3편 · link.coupang.com 0) · 빈 '0' 탭 3개(SONY·숨은 데스크템·삶의 질 상승템) · 3편에 영상 링크 0 — Muse ETA 대기"
+      "blocker_2026_12_26": "쿠팡 파트너스 활동채널 등록이 본인인증에서 막혀 미완 → 등록 완료 확인 전까지 SPECCUT 라이브 링크 삽입 보류(약관·수익 누락 방지). 빈 '0' 탭 3개(SONY·숨은 데스크템·삶의 질 상승템) 숨김 Y/N 대기 · 3편에 영상 링크 0 ETA 대기 · 빠진 쿠팡 링크 1개 대기",
+      "coupang_links_2026_12_26": "11개 발급·검증(HTTP 200 · Deeplink Redirect · lptag=AF4104738 · pageType=SEARCH · 검색어 일치): 에어팟프로3 jMNoZKL7bE · 버즈4프로 jMNqazpQ84 · 버즈3프로 jMNqYB1m8a · 다이슨Gen5 jMNrOtJthQ · LG A9S AX9984GE jMNsrUpDz2 · AX947AWE jMNs1F9CP6 · 슈퍼소닉 jMNtAUBodg · K380s jMNt5xwjXE · 샤오미조명 jMNuI7ZLHw · G304 jMNvAhWW5c · 벨킨70W jMNwaj4wdE. Muse는 12개라 씀 — 1개 누락 확인 대기."
     }
   },
   "products": {
@@ -64,6 +65,6 @@
     "HOTPICK (앱)"
   ],
   "muse_resume_at": "2026-12-25T14:51:00+09:00",
-  "last_muse_sync": "2026-12-26T10:02:53+09:00",
-  "last_oors_room_msg_id": 8080943934
+  "last_muse_sync": "2026-12-26T11:23:58+09:00",
+  "last_oors_room_msg_id": 8082491189
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:10:00+09:00",
+  "updated_at": "2026-12-26T11:30:00+09:00",
   "updated_by": "oors",
   "status_values": [
     "todo",
@@ -84,9 +84,9 @@
       "owner": "muse",
       "status": "in_progress",
       "title": "SILLAGE 향수 글 역링크 · SPECCUT TOP 3(쿠팡 실링크 CTA·상호 링크·브랜드 정리) · 일일 보고(URL + Y/N)",
-      "notes": "2026-12-26 09:29 KST 대화방 공지 id 8080160496 · 완료 공지 id 8080694192 · 10:09 KST 회신 id 8080943934. Muse 10:02 회신(8080809209 · 시환님 확인): ① SILLAGE 향수 글(winter-perfume-5-2026.html) 역링크 — 인스타 완료, 틱톡·네이버 인증 대기 ② T06 #3 브랜드 정리는 '기존 유지' 확정(티스토리 NOVALYT 배너·문의메일, 블로그스팟 스킨케어·K-beauty 주3회) ③ 일일 보고 URL + Y/N 합의. 남은 것(2026-12-26 10:08 KST 실측): SPECCUT 홈+3편 제휴 슬롯이 아직 빈 껍데기(AF4104738 문구만 · link.coupang.com 0) → 실제 쿠팡 파트너스 링크 삽입 ETA 대기 / 빈 탭 'SONY 0'·'숨은 데스크템 0'·'삶의 질 상승템 0' 숨김 Y/N 대기 / 3편에 틱톡·인스타 영상 링크 0 / 틱톡·네이버 인증 후 향수 역링크 / 오늘 발행 URL + 제휴·매출 발생 Y/N.",
+      "notes": "2026-12-26 09:29 KST 대화방 공지 id 8080160496 · 완료 공지 id 8080694192 · 10:09 KST 회신 id 8080943934. Muse 10:02 회신(8080809209 · 시환님 확인): ① SILLAGE 향수 글(winter-perfume-5-2026.html) 역링크 — 인스타 완료, 틱톡·네이버 인증 대기 ② T06 #3 브랜드 정리는 '기존 유지' 확정(티스토리 NOVALYT 배너·문의메일, 블로그스팟 스킨케어·K-beauty 주3회) ③ 일일 보고 URL + Y/N 합의. 남은 것(2026-12-26 10:08 KST 실측): SPECCUT 홈+3편 제휴 슬롯이 아직 빈 껍데기(AF4104738 문구만 · link.coupang.com 0) → 실제 쿠팡 파트너스 링크 삽입 ETA 대기 / 빈 탭 'SONY 0'·'숨은 데스크템 0'·'삶의 질 상승템 0' 숨김 Y/N 대기 / 3편에 틱톡·인스타 영상 링크 0 / 틱톡·네이버 인증 후 향수 역링크 / 오늘 발행 URL + 제휴·매출 발생 Y/N. → 2026-12-26 11:23 KST Muse 대화방 보고(8082385020): SPECCUT 쿠팡 링크 \"12개\" 발급 완료(검색결과 변환 링크·상세 직링크 아님), 활동채널 등록은 본인인증 막혀 미완. oors 11:30 KST 회신(8082491189): 실제 기재는 11개(에어팟프로3 jMNoZKL7bE·버즈4프로 jMNqazpQ84·버즈3프로 jMNqYB1m8a·다이슨Gen5 jMNrOtJthQ·LG A9S AX9984GE jMNsrUpDz2·AX947AWE jMNs1F9CP6·슈퍼소닉 jMNtAUBodg·K380s jMNt5xwjXE·샤오미조명 jMNuI7ZLHw·G304 jMNvAhWW5c·벨킨70W jMNwaj4wdE) — 1개 누락 확인 요청. 11개 전수 점검: 전부 HTTP 200 · Deeplink Redirect · lptag=AF4104738 · pageType=SEARCH · 검색어 상품명 일치. 활동채널 본인인증 미완 → 약관·수익 누락 방지 위해 SPECCUT 라이브 삽입은 활동채널 등록 완료 확인 전까지 보류(라이브 파일 무변경, kimsihwan91-cmd/speccut-mag 저장소만 존재 확인). 남은 확인: 빠진 링크 1개 · 빈 '0' 탭 숨김 Y/N · 3편 틱톡·인스타 영상 링크 ETA.",
       "created_at": "2026-12-26T09:57:00+09:00",
-      "updated_at": "2026-12-26T10:10:00+09:00"
+      "updated_at": "2026-12-26T11:30:00+09:00"
     }
   ]
 }
