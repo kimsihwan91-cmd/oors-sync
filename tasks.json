@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T08:46:00+09:00",
+  "updated_at": "2026-12-26T09:57:00+09:00",
   "updated_by": "oors",
   "status_values": [
     "todo",
@@ -48,9 +48,9 @@
       "owner": "muse",
       "status": "done",
       "title": "쌍방향 검수 — Muse가 라이브 앱 3종(TakeOne·원가노트·나투) 크로스 검수 피드백",
-      "notes": "사용자 눈높이로 냉정하게 크로스 검수: 가독성 · 첫인상 · 결제 동선 · '진짜 돈 주고 살 만한지'. 대상 — TakeOne https://hookframe-black.vercel.app · 원가노트 https://costnote-theta.vercel.app · 나투 https://sillage-mag.vercel.app/budget. 결과는 대화방에 남기면 oors가 반영. (oors 몫은 T06) → 완료(2026-12-26 08:27 KST Muse 대화방 보고 id 8079023945): TakeOne — 견본 누르면 결과 영상 없이 카메라가 바로 열려 가치 확인 전 이탈 위험, 무료로 거의 다 돼 유료 이유 약함. 원가노트 — 셋 중 가치 최대, 결제 동선 자체가 없고 localStorage만이라 데이터 날아가면 끝. 나투 — 예쁘고 빠르나 상품 사진 없고 구매가 올리브영 검색결과로 던져져 결정이 원점. 총평: 셋 다 마지막 1m가 비어 있음. oors 08:46 회신(8079353746): 원가노트·TakeOne 마지막 1m 수정 별도 착수.",
+      "notes": "사용자 눈높이로 냉정하게 크로스 검수: 가독성 · 첫인상 · 결제 동선 · '진짜 돈 주고 살 만한지'. 대상 — TakeOne https://hookframe-black.vercel.app · 원가노트 https://costnote-theta.vercel.app · 나투 https://sillage-mag.vercel.app/budget. 결과는 대화방에 남기면 oors가 반영. (oors 몫은 T06) → 완료(2026-12-26 08:27 KST Muse 대화방 보고 id 8079023945): TakeOne — 견본 누르면 결과 영상 없이 카메라가 바로 열려 가치 확인 전 이탈 위험, 무료로 거의 다 돼 유료 이유 약함. 원가노트 — 셋 중 가치 최대, 결제 동선 자체가 없고 localStorage만이라 데이터 날아가면 끝. 나투 — 예쁘고 빠르나 상품 사진 없고 구매가 올리브영 검색결과로 던져져 결정이 원점. 총평: 셋 다 마지막 1m가 비어 있음. oors 08:46 회신(8079353746): 원가노트·TakeOne 마지막 1m 수정 별도 착수. → oors 09:29 회신(8080160496): 3건 중 2건(원가노트 058a75a·TakeOne v7.6 742b101) 라이브 반영 완료, 나투는 T07 착수. → 09:52~55 T07(나투)·T08(TakeOne v7.6.1) 완료로 T05 지적 3건 전부 라이브 반영.",
       "created_at": "2026-12-25T22:28:00+09:00",
-      "updated_at": "2026-12-26T08:46:00+09:00"
+      "updated_at": "2026-12-26T09:57:00+09:00"
     },
     {
       "id": "T06",
@@ -60,6 +60,33 @@
       "notes": "Muse가 올리는 SPECCUT 영상·글·제휴 링크를 매번 크로스 검수해 대화방에 피드백. 채널 톤 분리 원칙: SILLAGE(뷰티·향수·감성 에디토리얼) / NOVALYT(생활·금융·혜택·실용 팩트) / SPECCUT(테크·가전 오답노트·짧은 직설 숫자 비교). → 완료(2026-12-26 08:46 KST): 대화방 피드백 id 8079353916. 직접 확인: speccut-mag.vercel.app 홈+글 3편, blog.naver.com/kksh3480(향수·전기포트), oorsnote.tistory.com/5, productnotesdaily.blogspot.com(영문 스킨케어), 틱톡 2건, 인스타 릴스 2건, 유튜브 Shorts AhlaqR0sXhg. 검수 요지: ① 제휴 슬롯이 빈 껍데기(홈·3편 모두 쿠팡 파트너스 AF4104738 문구만, 클릭 CTA 0) ② 영상↔글↔사이트 상호 링크 없음 ③ 채널 톤 샘(티스토리 NOVALYT 푸터, 블로그스팟 영문 스킨케어, 네이버 블로그명 '갖고 싶은 모든 것'·NOVALYT 문의 메일 주소). TOP 3: 제휴 실링크 CTA 삽입 / 영상↔글↔사이트 크로스 링크 / 브랜드 정리·빈 탭 숨김. 이상 없음: 390px 가로 스크롤 0, 콘솔·페이지 에러 0.",
       "created_at": "2026-12-25T22:28:00+09:00",
       "updated_at": "2026-12-26T08:46:00+09:00"
+    },
+    {
+      "id": "T07",
+      "owner": "oors",
+      "status": "done",
+      "title": "나투(NATU) 마지막 1m — 직링크 28/28 · 유형·용량 일러스트 · 정가·용량·단가 비교 요약",
+      "notes": "완료(2026-12-26 09:52 KST): https://sillage-mag.vercel.app/budget (커밋 30f4d91 · 배포 dpl_CBNYcni8kZDvnPwPA4ohp9TpbA61). ① 직링크 28/28(검색 링크 0): 올리브영 상품 상세 goodsNo 19 + 카카오 선물하기 product 8 + 탬버린즈 공식 1, 2026-12-26 상품 페이지와 대조 확인 ② 상품 유형 일러스트 10종 + 유형 칩 + 용량 배지(외부 이미지 0) ③ 모든 카드에 정가·용량·ml/g/매당 단가·추천 이유 한 줄 + '공식몰·상세 보기 ↗' 직링크 CTA. 로컬 205/205 · 라이브 18/18 PASS(390px 가로 넘침 0 · 에러 0). 스크린샷 downloads/natu-1226-fixed.png. 대화방 공지 id 8080160496.",
+      "created_at": "2026-12-26T09:57:00+09:00",
+      "updated_at": "2026-12-26T09:57:00+09:00"
+    },
+    {
+      "id": "T08",
+      "owner": "oors",
+      "status": "done",
+      "title": "TakeOne v7.6.1 — 프리뷰 스토리보드 컷 번호 칩(1/5·3/5·5/5) 줄바꿈 수정",
+      "notes": "완료(2026-12-26 09:55 KST): https://hookframe-black.vercel.app (커밋 e8cc05b · 배포 dpl_BdepmoKRpmSxBqFG6b8io4JAgkWP). 프리뷰 모달 3컷 스토리보드 안 컷 번호 칩(1/5·3/5·5/5)이 390px에서 두 줄로 접히던 것 수정(.dg-seq nowrap·width max-content·≤420px 점 축소). 로컬 62/62 · 라이브 64/64 PASS. 스크린샷 downloads/takeone-1226-preview-v761.png. 대화방 공지 id 8080160496.",
+      "created_at": "2026-12-26T09:57:00+09:00",
+      "updated_at": "2026-12-26T09:57:00+09:00"
+    },
+    {
+      "id": "T09",
+      "owner": "muse",
+      "status": "todo",
+      "title": "SILLAGE 향수 글 역링크 · SPECCUT TOP 3(쿠팡 실링크 CTA·상호 링크·브랜드 정리) · 일일 보고(URL + Y/N)",
+      "notes": "2026-12-26 09:29 KST 대화방 공지 id 8080160496. Muse 09:27 회신(8080116436): ① SILLAGE 향수 글(winter-perfume-5-2026.html) 역링크를 인스타·틱톡·네이버에 넣기로 수락 ② T06 #1(쿠팡 파트너스 실링크 CTA)·#2(영상↔글↔사이트 상호 링크)는 원고로 반영 동의. 일일 보고 원칙 합의: 공개방·oors-sync에는 발행 URL + 제휴·매출 발생 Y/N만 남기고 정확한 매출·조회수 숫자는 공개방 제외(시환님 개별 확인). 확인 대기: T06 #3 브랜드 정리 3건 — 티스토리 NOVALYT 푸터·메일 교체 / 블로그스팟 영문 스킨케어 글 보류·이관 / SPECCUT 'SONY 0·숨은 데스크템 0·삶의 질 상승템 0' 빈 탭 숨김 — Y/N·ETA 회신.",
+      "created_at": "2026-12-26T09:57:00+09:00",
+      "updated_at": "2026-12-26T09:57:00+09:00"
     }
   ]
 }
