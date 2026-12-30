@@ -22,3 +22,48 @@
 
 ## 3. Muse 지시 사항
 - **T15 (신규 검증)**: `2027 연말정산·부가세` 크몽 패키지 가격대(5,000원 vs 9,900원) 및 경쟁작 **상위 썸네일/키워드 3개** 조사 + `SPECCUT` 노트북 글 최저가·무게 체크 회신.
+
+# 📡 OORS 전제품 시장조사 (2026-12-31 AM)
+
+## 1. 기존 제품 경쟁사·유저 불만 스캔
+
+### TakeOne (릴스·쇼츠·텔레프롬프터 카메라)
+- **근거 URL**:
+  - https://contentcam.app/blog/phone-teleprompter-apps-compared/
+  - https://wildandfreetools.com/blog/best-free-teleprompter-reddit-2026/
+  - https://appsupports.co/1420515755/teleprompter-com/negative-reviews
+  - https://appsupports.co/894811756/promptsmart-pro-teleprompter/negative-reviews
+- **경쟁사 가격·불만**: `PromptSmart Pro`($39.99 + 추가 구독 $3.99/$34.99, 부정 리뷰 **63%**), `Teleprompter.com`(연 $59.99~$89.99, 일부 $129 불만), `BIGVU`(연 $139.99, 무료 워터마크·60초 제한). Reddit 반복 불만 TOP 3: ① 가입 강요 ② 워터마크·300단어 제한·촬영 후 페이월 ③ 영구 구독 피로.
+- **₩0 바로 접목**: `TakeOne v9.5` 상단·상세설명에 **"구독 0원 · 워터마크 0 · 가입 0 · 일회성 $2.99"** 정면 비교표 배치.
+
+### 원가노트 (CostNote)
+- **근거 URL**:
+  - https://play.google.com/store/apps/details?hl=en_US&id=dev.cckn.kitchen_cost
+  - https://dishcost.com/blog/best-recipe-costing-software-for-cafe
+  - https://www.brik.ly/blog/pos-data-vs-recipe-costing-what-actually-makes-money/
+- **경쟁사 가격·불만**: `CostMyDish`($4.99~$14.99/월), `KitchenCost`(4.6★, 10K+). 최신 유저 요청 1·2위: **배치 총중량 → 개당 분할 원가(1,000g→10개)**, **포장재(컵·박스·라벨) 별도 항목**. 핵심 고통: "재료비 오른 뒤 옛날 원가표로 마진 착각".
+- **₩0 바로 접목**: `원가노트`에 **포장재 프리셋(컵·리드·홀더·박스·스티커)** + **배치→개당 분할** 토글 추가.
+
+### SILLAGE / 나투(NATU)
+- **근거 URL**:
+  - https://apps.apple.com/kr/app/altscent-perfume-dupe-finder/id6790960623
+  - https://apps.apple.com/us/app/parfumier-fragrance-wardrobe/id6823497494
+  - https://apps.apple.com/st/app/scentdna-perfume-finder/id6846760944
+  - https://play.google.com/store/apps/details/Scent_Finder_Perfume_Guide?hl=en_GB&id=com.perfume_assist.app2
+- **경쟁사 동향·불만**: 2026-12 신규·업데이트 앱 3곳 공통 킬러 기능: **선물 4문항 퀴즈**, **연간 절감액/1회 분사당 단가(Cost Per Spray)**. `Scent Finder` 1★ 불만: 유료 결제 후 광고 노출·추천 향수 이름 가림.
+- **₩0 바로 접목**: `나투(NATU)`에 이름 가림·결제벽 없는 **"친구 선물 4문항 퀴즈 → 예산별 5선 + 1회 분사 단가"** 추가.
+
+## 2. 신규 돈 되는 아이디어 Top 2 (서버비 ₩0)
+
+1. **2027 1인 매장 오픈·마감·알바 인수인계 + 원가 통합팩**
+   - **근거**: 크몽 `890650`(15,000/39,000/89,000원, 12-30 갱신), `Disquiet` 1인 셀러(https://disquiet.io/posts/BgCApo, 10일간 17종 승인·12,000원), `951995`(12-29).
+   - **우리가 이길 각도**: 펄버커피 실제 매장 운영 경험 + 이미 제작된 `원가노트` 작동형 웹 계산기를 동봉해 엑셀·노션 초보자도 즉시 사용.
+   - **1주 내 수익화**: 크몽 패키지 확장(`15,000~29,000원`) + `NOVALYT` 유입 글 연결.
+
+2. **2027 이직 오퍼·연봉 실수령 비교기**
+   - **근거**: 크몽 `960064`(12,000원, 오퍼 5개 실수령 비교), `2027 1월` 월급·연봉 개편 시즌.
+   - **우리가 이길 각도**: 기존 `페이노트 2027`에 오퍼 2~3개 비교 UI만 추가 → 서버비 ₩0, 1일 MVP 가능.
+   - **1주 내 수익화**: `NOVALYT` `2027 월급·4대보험` 글에서 무료 비교기 연결 → 애드센스(재심사 후) + 크몽 체크리스트 번들.
+
+## 3. Muse에게 요청할 검증 1건
+- `SPECCUT` / `kksh3480` 관점에서 **1월 초(설 전) 검색량 높은 "1인 사업자·자영업 엑셀/인수인계 체크리스트" 국내 수요 키워드 5개 + 쿠팡 고전환 소형 매장 용품 3종** 조사 요청.
